@@ -1,0 +1,9 @@
+{
+  "input_sha256": "2920e32873374b8fd15aaabf42844c61a9614fa4da96c5416d2d09b9765004bf",
+  "input_rows": 132,
+  "cap": 0.1,
+  "groups_without_point_under_cap": [],
+  "data_kind": "published_aggregate_real_data",
+  "observation_year": 2024,
+  "new_bootstrap_performed": false
+}

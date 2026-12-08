@@ -1,0 +1,458 @@
+{
+  "source_package": "Contrail_Action_Lab.zip",
+  "package_sha256": "253bebae44b34e32795cd6549d9a0613a4e7812305a51576a9e2f9f7ccc5d15c",
+  "substack_source_version": 4,
+  "article_text_version": 3,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 3645,
+      "sha256": "412b8cb1a3c0946d15fa51540a2a2d42c22afdf723e74c8ec089ef28b1959d92"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 1731,
+      "sha256": "aa2b248372239cd9d1bbdeec93e61a3b4c54e8fa460166823f1fbc59daef8d33"
+    },
+    {
+      "path": "article/Substack_Contrails.docx",
+      "bytes": 42413,
+      "sha256": "50e7325857c9960198e6e6ee995b24bdd48bd9590a05051b9577f9484b085303"
+    },
+    {
+      "path": "article/Substack_Contrails.md",
+      "bytes": 10936,
+      "sha256": "c1a3ecf4bd6a7ba81baf10f6a3d132fb11ceb1d144d31a1686edd1dd506e5283"
+    },
+    {
+      "path": "data/reference/contrailbench_v1_benchmarks.csv",
+      "bytes": 29024,
+      "sha256": "2920e32873374b8fd15aaabf42844c61a9614fa4da96c5416d2d09b9765004bf"
+    },
+    {
+      "path": "data/reference/provenance.json",
+      "bytes": 452,
+      "sha256": "5c55629b5f88c5b61cb20603383bae3889d855f4bd1746f1e3cf64bc50797128"
+    },
+    {
+      "path": "data/synthetic/ml_segments.csv",
+      "bytes": 96075,
+      "sha256": "497aaf22c27481483efad182c927b390328a61e515ee063835de072f7aeaac9a"
+    },
+    {
+      "path": "data/synthetic/spatial_contributions.csv",
+      "bytes": 3206,
+      "sha256": "05af041e29e5e5389444de8fdb45bac77a51cfcb52ff42be24828cc2c46b1777"
+    },
+    {
+      "path": "data/synthetic/verified_assessments.json",
+      "bytes": 2475,
+      "sha256": "9b34238b018a5319c101de6db92eadc17558b2d5a91352c8c146ddba66ff6d21"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 7545,
+      "sha256": "348b233d719edc0501ef5d168714322af3fb90bb932b089617ef167caed84485"
+    },
+    {
+      "path": "docs/CONTRIBUTION_PLAN.md",
+      "bytes": 3792,
+      "sha256": "faab876a7578de829bf50e038df6bb4710846d49176858e7e34fd798d48ce00e"
+    },
+    {
+      "path": "docs/DATA_CONTRACTS.md",
+      "bytes": 3324,
+      "sha256": "31c88e1afeb4950b5b83aff67585ec16ea10de0acd80f98bf03868b84b202b39"
+    },
+    {
+      "path": "docs/FACT_CHECK.md",
+      "bytes": 2435,
+      "sha256": "53304a3fccc66f102823c533b7d20b3f4437cdd65a5c605cca3d3cb99f2c30ef"
+    },
+    {
+      "path": "docs/ML_RESEARCH_PLAN.md",
+      "bytes": 6937,
+      "sha256": "d7614601c8b96379942069b9b6077089be2a5e6734f3f95f37872413b54b0543"
+    },
+    {
+      "path": "docs/ORIGINAL_ACTION_LAB_README.md",
+      "bytes": 3645,
+      "sha256": "412b8cb1a3c0946d15fa51540a2a2d42c22afdf723e74c8ec089ef28b1959d92"
+    },
+    {
+      "path": "explorer/Contrail_Explorer.html",
+      "bytes": 90328,
+      "sha256": "ab24cf39fd3fcb7f5c01e9a39b92388f02646804545a7156696a137afefc1adc"
+    },
+    {
+      "path": "publications/archive/Contrails_Essay.md",
+      "bytes": 11946,
+      "sha256": "d1be5226e3d678a987e200fc537f7e0dca69a8cd20cec7883adfdbbf97554ad7"
+    },
+    {
+      "path": "publications/archive/Contrails_Publication_Kit.md",
+      "bytes": 30003,
+      "sha256": "1b21fe6cf4d061dfdd2eeb2dff064a0888a5596d463924f0e3f884f843c43597"
+    },
+    {
+      "path": "publications/archive/Contrails_Revised_Essay.docx",
+      "bytes": 611972,
+      "sha256": "07e8ca341cbedc4456dc354ff6471e444adc1b5b628f1057acad111b0f39c166"
+    },
+    {
+      "path": "publications/archive/figures/01_altitude_schematic.png",
+      "bytes": 201841,
+      "sha256": "5d82d98b370f6cbfae344d437fc984fe72b5ba4f46d4a760c86955ffcf8f51c4"
+    },
+    {
+      "path": "publications/archive/figures/01_altitude_schematic.svg",
+      "bytes": 6085,
+      "sha256": "ac2c3ae86e146b75013377f437adf04f144bbd1d9f6568ef2aa4c2a282e68393"
+    },
+    {
+      "path": "publications/archive/figures/02_targeted_opportunity.png",
+      "bytes": 184080,
+      "sha256": "f86bfa4cfa9a91ea81cbf3c9962a27ea12d5c2b92b714702fa77edd2d43e6084"
+    },
+    {
+      "path": "publications/archive/figures/02_targeted_opportunity.svg",
+      "bytes": 6278,
+      "sha256": "2316c78c670406b6839381b82db45beec4e8dde16e086a87b4def6de86319392"
+    },
+    {
+      "path": "publications/archive/figures/03_trial_results.png",
+      "bytes": 241984,
+      "sha256": "c5dd95f0e75672935a9b437e212b4f24a66d44937b8dcec07f2a717866dd721e"
+    },
+    {
+      "path": "publications/archive/figures/03_trial_results.svg",
+      "bytes": 7828,
+      "sha256": "c81c94e22108ac64c3e7625efd153a205721e47bf4b6550906600b329aed0738"
+    },
+    {
+      "path": "publications/archive/figures/chart_data.csv",
+      "bytes": 652,
+      "sha256": "7edf0eac917b43d94214574be5653c671841fbdd581d284b6585772d8e5e15d0"
+    },
+    {
+      "path": "publications/archive/figures/rebuild_figures.py",
+      "bytes": 6310,
+      "sha256": "d9997906ff801bd3e4eb906ec480ac5e1d44b3a28ddc080420afa5d1d540c726"
+    },
+    {
+      "path": "publications/archive/original_essays/AI-Driven Contrail Mitigation.docx",
+      "bytes": 3291788,
+      "sha256": "95c9e33fa8aedf0a1691eb1940f72f8b884a124bcf93aba3e1957f8a12f6e211"
+    },
+    {
+      "path": "publications/archive/original_essays/Fixing Aviation's Hidden Climate Problem_ AI Contrail Avoidance and Tax Incentives.docx",
+      "bytes": 658583,
+      "sha256": "c60de6e016f7a47a0b0cc7ed6256b57921c3ea47c69cf55df76c798b7228ec8b"
+    },
+    {
+      "path": "publications/archive/visual_edition/PUBLISHING_NOTES.md",
+      "bytes": 2612,
+      "sha256": "7761f88f63a7c839b9f9586bb0f8bd29d7aea2c5347ab6606a7ffcb3fef650d1"
+    },
+    {
+      "path": "publications/archive/visual_edition/Substack_Contrails_Visual.docx",
+      "bytes": 3182931,
+      "sha256": "e83d1bdaa17178534dda2cfdb78942adaee162f23e42146f03a2ef45e412e6df"
+    },
+    {
+      "path": "publications/archive/visual_edition/Substack_Contrails_Visual.md",
+      "bytes": 5808,
+      "sha256": "61dcae98f0166266ab156f4cc4297b48331635055febd41a72160ee0d4da18fa"
+    },
+    {
+      "path": "publications/archive/visual_edition/Substack_Contrails_Visual.pdf",
+      "bytes": 980749,
+      "sha256": "6f6e842ae1840ada61e11f6e3634ebb7dcf56a2147d2cb940d90112cc9737691"
+    },
+    {
+      "path": "publications/archive/visual_edition/build_visual_edition.py",
+      "bytes": 19875,
+      "sha256": "550b4d5c92f92d4e375148a01f6ffcb0b61d3814621e3621cad00d43eb258992"
+    },
+    {
+      "path": "publications/archive/visual_edition/chart_data.csv",
+      "bytes": 725,
+      "sha256": "9ed2e7cfdb584bffbe5e710bcb9b7b145f879a59d994a3c837aefc57a25d7f11"
+    },
+    {
+      "path": "publications/archive/visual_edition/images/01_target_the_impact.png",
+      "bytes": 83961,
+      "sha256": "e3773031b6cb52be3fd4ae4509e1a8d237be933adb77b7b953b12f1eaca98003"
+    },
+    {
+      "path": "publications/archive/visual_edition/images/01_target_the_impact.svg",
+      "bytes": 3487,
+      "sha256": "0c8b198ce5dc79318fa67cb5b1c1109037ae496bbfbfda9b8f6aa992b54a237c"
+    },
+    {
+      "path": "publications/archive/visual_edition/images/02_data_to_decision.png",
+      "bytes": 114924,
+      "sha256": "e8e239f4249749570bcd80ec289a4679cc1a74737f621c42febc2a01f4b6b97c"
+    },
+    {
+      "path": "publications/archive/visual_edition/images/02_data_to_decision.svg",
+      "bytes": 6270,
+      "sha256": "7d8778e70e225313e2e5b9d700ef8324e63d3a6de98df71a0b144046dd8e068e"
+    },
+    {
+      "path": "publications/archive/visual_edition/images/03_change_the_altitude.png",
+      "bytes": 91081,
+      "sha256": "d06590dad1b27c2fbbe922253e2be6586b2c36202dcf6dd2d069be9840c0d08b"
+    },
+    {
+      "path": "publications/archive/visual_edition/images/03_change_the_altitude.svg",
+      "bytes": 3658,
+      "sha256": "4a87a90c0d86cdc00410e621953686c4f23cceb50a75cf7ab157e16b6cc19faf"
+    },
+    {
+      "path": "publications/archive/visual_edition/images/04_what_the_trial_found.png",
+      "bytes": 103438,
+      "sha256": "ccd1fcba2d41dae409b9fb63a2513e912830943a274531579f6a999188a9e356"
+    },
+    {
+      "path": "publications/archive/visual_edition/images/04_what_the_trial_found.svg",
+      "bytes": 5789,
+      "sha256": "043cd27b4a6956d98e8c985d63d8f1546a9926bf4f7adf8c596c55d7a1019477"
+    },
+    {
+      "path": "publications/archive/visual_edition/images/05_make_action_worthwhile.png",
+      "bytes": 122953,
+      "sha256": "9c568f6c34c4e28623e3ac947fd04e082c2890e8413b2582a83322340db2771d"
+    },
+    {
+      "path": "publications/archive/visual_edition/images/05_make_action_worthwhile.svg",
+      "bytes": 6592,
+      "sha256": "b994ccb89c8ef92d172493e4490b6071cb7b864a5441e9b2cccac44fee94bd92"
+    },
+    {
+      "path": "publications/archive/visual_edition/images/AtlanticOcean_amo_2012147_lrg.jpg",
+      "bytes": 168021,
+      "sha256": "bf70f6ed57a290881dcae2c6aea0c270c94fbdad2936c821f2a1a6a8a627de36"
+    },
+    {
+      "path": "publications/archive/visual_edition/images/AtlanticOcean_amo_2012147_lrg.png",
+      "bytes": 1370614,
+      "sha256": "c09f6f6cef7c98a3f317a1a225c6f2a71515a50f267df5225bc67397a87a3643"
+    },
+    {
+      "path": "publications/archive/visual_edition/images/AtlanticOcean_tmo_2012147_lrg.jpg",
+      "bytes": 147889,
+      "sha256": "8c66029a8c253be4f092dc851527e92a100aed8fcef70580e5347ff3b9ce8bd6"
+    },
+    {
+      "path": "publications/archive/visual_edition/images/AtlanticOcean_tmo_2012147_lrg.png",
+      "bytes": 1316082,
+      "sha256": "94beda3be3e575a56fd64ee3e3d2271bb15948975eb7cc77eb74145693bff50c"
+    },
+    {
+      "path": "publications/archive/visual_edition/visual_manifest.json",
+      "bytes": 5604,
+      "sha256": "91648b952a27c341525c1c817d2a65711cfe8e27c235dcc43d65281057d34103"
+    },
+    {
+      "path": "publications/substack/ART_DIRECTION.md",
+      "bytes": 1134,
+      "sha256": "23562f1f07f4529250c1fc2e3dad5e0239ed599f939b72097ed4add3f2a3ecc2"
+    },
+    {
+      "path": "publications/substack/BUILD_INFO.json",
+      "bytes": 2771,
+      "sha256": "12fe06307e89af06eeaae93e4cbfa861036f0481006df22464ec8aa8017c4165"
+    },
+    {
+      "path": "publications/substack/Contrails_Article.md",
+      "bytes": 18032,
+      "sha256": "28f30208f88f17c79173359cbc94d6ea40c88a790a4ab79190dc2943971b9c43"
+    },
+    {
+      "path": "publications/substack/Contrails_Substack_Preview.html",
+      "bytes": 7213503,
+      "sha256": "ac07eec2f0ebc16f32423ac813f92bdc341c915c49878a0947783ba4ade60940"
+    },
+    {
+      "path": "publications/substack/README.md",
+      "bytes": 3575,
+      "sha256": "cb0848f07d180c938a3c29bcda0de7c8891bcc04a850b063f57d320a2ceeb47e"
+    },
+    {
+      "path": "publications/substack/article.template.html",
+      "bytes": 50928,
+      "sha256": "4e9b08bcc4857b91c4eb4f230a644910f4f6af5522122a5734d3ed69d6f52eca"
+    },
+    {
+      "path": "publications/substack/assets/ATTRIBUTION.md",
+      "bytes": 1263,
+      "sha256": "381b582655ac2bcd09f8e527be3aa966b36719cbb20951954b9540c8bee9fed6"
+    },
+    {
+      "path": "publications/substack/assets/cambridge_roadmap.png",
+      "bytes": 60818,
+      "sha256": "6c8e2919778d7f48f8f9acdb9002bbc2ce8804d68ce6dcd436a1010fa555adc2"
+    },
+    {
+      "path": "publications/substack/assets/google_climate_impact.png",
+      "bytes": 811225,
+      "sha256": "1ee4256687e050567cbaa117dafb55fe2c078af25b7ac11af8e7d11cf72aecbd"
+    },
+    {
+      "path": "publications/substack/assets/google_contrail_formation.png",
+      "bytes": 797542,
+      "sha256": "a153dafc7c3e42732968c2cc34a7808598c4db3dbc2bda8d2ad12b8ab3ba09d5"
+    },
+    {
+      "path": "publications/substack/assets/ground_field.png",
+      "bytes": 3058418,
+      "sha256": "cdcc756ed4aab20ddd56938dd384dbba00f946c2d293adb8c7a59cbd00e44c55"
+    },
+    {
+      "path": "publications/substack/assets/nasa_aqua.jpg",
+      "bytes": 168021,
+      "sha256": "bf70f6ed57a290881dcae2c6aea0c270c94fbdad2936c821f2a1a6a8a627de36"
+    },
+    {
+      "path": "publications/substack/assets/nasa_terra.jpg",
+      "bytes": 147889,
+      "sha256": "8c66029a8c253be4f092dc851527e92a100aed8fcef70580e5347ff3b9ce8bd6"
+    },
+    {
+      "path": "publications/substack/assets/operation_blue_skies.png",
+      "bytes": 322164,
+      "sha256": "dde0518fb781cb291bfd46a387def0cdf16dcd78cc02d2245164bf4c6314e6a8"
+    },
+    {
+      "path": "publications/substack/build.py",
+      "bytes": 2851,
+      "sha256": "30de323cb1b512295a70753344dc795f31a9782fbc3bf0b91fb9615bbd8e5500"
+    },
+    {
+      "path": "publications/substack/draft_tools.py",
+      "bytes": 2771,
+      "sha256": "9160c3767cb1af18f908675d48ca39c565e578f15b6529a0f16a461a4ea14d5f"
+    },
+    {
+      "path": "publications/substack/editor.js",
+      "bytes": 7743,
+      "sha256": "9fb8ad8b61f0eac9376800d996807498b6abff44f88dfe59663d1580289c1729"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 451,
+      "sha256": "08358eea94625d5a79db213586a1c0c7446f4946dc7b80df5d366394fe180f27"
+    },
+    {
+      "path": "reports/benchmark/Benchmark_Trends_Report.md",
+      "bytes": 5582,
+      "sha256": "74ae22f37581e156dccdf4211c30fb232e9c7c7c584cce20a70f86897b68efed"
+    },
+    {
+      "path": "reports/benchmark/benchmark_tradeoffs.png",
+      "bytes": 208589,
+      "sha256": "8cb8fd088afec8a47e90ba1a31b5cd9a29a12249b022f182752e6068974970f5"
+    },
+    {
+      "path": "reports/benchmark/run_manifest.json",
+      "bytes": 275,
+      "sha256": "b79a06889c00b0108c25136f2acf0850d3849b4c5d7ab8ad868ba433df6796fa"
+    },
+    {
+      "path": "reports/benchmark/selected_operating_points.csv",
+      "bytes": 2892,
+      "sha256": "9c103b823c8c152947f7a113cc7e35b67d329c5526bb75aea0019c72c5c2b411"
+    },
+    {
+      "path": "reports/demo/simulated_credits.json",
+      "bytes": 762,
+      "sha256": "bac979fd6f98151da4adefa22ff6b7efe074082af23173cf971a94996f27c430"
+    },
+    {
+      "path": "reports/demo/spatial_bins.csv",
+      "bytes": 1090,
+      "sha256": "03f4fc144b16922c863db8af93d86ebf819a38adab695af695b06263222b2ea8"
+    },
+    {
+      "path": "reports/ml_demo/MODEL_CARD.md",
+      "bytes": 398,
+      "sha256": "3e90aa3720646c595666b8deecbe41476beea27de3a3faf72517cc27ef8d9319"
+    },
+    {
+      "path": "reports/ml_demo/experiment.json",
+      "bytes": 1137,
+      "sha256": "8ed3f44ce5f3d5399cde6a60aed75a4cc2b0f84e3686a01a8dba00bc53f1ea53"
+    },
+    {
+      "path": "reports/ml_demo/test_predictions.csv",
+      "bytes": 14247,
+      "sha256": "c45676c5258361cdeb5e234c9be99bbe567f0eb0768a1254ca252237a57f8b1d"
+    },
+    {
+      "path": "requirements-tested.txt",
+      "bytes": 163,
+      "sha256": "9c08b260cda711bea27f0887bbac1a4ad9f801b86c77b75a79efbb28d12cf3d8"
+    },
+    {
+      "path": "scripts/build_article_docx.py",
+      "bytes": 2539,
+      "sha256": "40c5a19622f877814471d5a7f6ece23e3263ae8634b0a6cd8d79e38e04684e9b"
+    },
+    {
+      "path": "scripts/build_explorer.py",
+      "bytes": 16473,
+      "sha256": "a2f13765e68f49b5210bfb04edcdabee001845acf7022c099edd764802e5b366"
+    },
+    {
+      "path": "scripts/make_fixtures.py",
+      "bytes": 2576,
+      "sha256": "d20a7351eb15a62fc4755f33b1b744c9e478af3803492c9423553e9d6a8b5ab3"
+    },
+    {
+      "path": "src/contrail_lab/__init__.py",
+      "bytes": 107,
+      "sha256": "3d183a7e5d12ba5831ba5210838f484de65cb87b2d324601059c3e333852cce8"
+    },
+    {
+      "path": "src/contrail_lab/benchmark.py",
+      "bytes": 10563,
+      "sha256": "977d5768a9d641e2205b5f3b94f94d3ae32d2870380b51a4983c806949a4e43f"
+    },
+    {
+      "path": "src/contrail_lab/cli.py",
+      "bytes": 1915,
+      "sha256": "178b5a44c0da70f91a4291293334cadc2e99624cbbf5cd516e7b372a3dda9357"
+    },
+    {
+      "path": "src/contrail_lab/incentives.py",
+      "bytes": 4761,
+      "sha256": "9a400b860eef5d86512c05fa243049e34848c3f86c32ab5420baa11f9eaa67cd"
+    },
+    {
+      "path": "src/contrail_lab/ml.py",
+      "bytes": 5802,
+      "sha256": "bc62446c490c1bf3bf969b8a5e9a98b52bf13071c43faf64e85695e1fb8d319f"
+    },
+    {
+      "path": "src/contrail_lab/spatial.py",
+      "bytes": 3256,
+      "sha256": "be79fafb8b509530b6350d1c49b65e3bcc2e150bcc855a376c7eff147b6175b7"
+    },
+    {
+      "path": "tests/test_core.py",
+      "bytes": 4688,
+      "sha256": "7c344878ed0c7216a5f1249e82104c9ce791c55634f6815b1c9fd87ac43daf7c"
+    },
+    {
+      "path": "third_party/ContrailBench_APACHE_2_LICENSE.txt",
+      "bytes": 10174,
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    {
+      "path": "third_party/README.md",
+      "bytes": 1085,
+      "sha256": "18fa865efad6236ba81236ea65577faf0a17069b5c776287089cd7fe27a93475"
+    }
+  ]
+}

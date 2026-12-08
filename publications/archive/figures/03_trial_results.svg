@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="511.2pt" viewBox="0 0 864 511.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T18:59:45.184170</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 511.2 
+L 864 511.2 
+L 864 0 
+L 0 0 
+z
+" style="fill: #fafcfd"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 267.84 327.168 
+L 786.24 327.168 
+L 786.24 132.912 
+L 267.84 132.912 
+z
+" style="fill: #fafcfd"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 267.84 203.013078 
+L 327.9744 203.013078 
+L 327.9744 172.607791 
+L 267.84 172.607791 
+z
+" clip-path="url(#pc44d0318bd)" style="fill: #17334a"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 267.84 287.472209 
+L 589.248 287.472209 
+L 589.248 257.066922 
+L 267.84 257.066922 
+z
+" clip-path="url(#pc44d0318bd)" style="fill: #007e87"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526777" x="267.84" y="342.805813" transform="rotate(-0 267.84 342.805813)">0%</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526777" x="371.52" y="342.805813" transform="rotate(-0 371.52 342.805813)">20%</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526777" x="475.2" y="342.805813" transform="rotate(-0 475.2 342.805813)">40%</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526777" x="578.88" y="342.805813" transform="rotate(-0 578.88 342.805813)">60%</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526777" x="682.56" y="342.805813" transform="rotate(-0 682.56 342.805813)">80%</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526777" x="786.24" y="342.805813" transform="rotate(-0 786.24 342.805813)">100%</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #526777" transform="translate(79.1075 177.188435)">All avoidance-eligible</text>
+      <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #526777" transform="translate(124.1075 195.104935)">assigned flights</text>
+      <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #526777" transform="translate(170.3175 213.021435)">n = 1,232</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #526777" transform="translate(92.32 261.647565)">Followed avoidance</text>
+      <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #526777" transform="translate(114.2925 279.564065)">plans (subgroup)</text>
+      <text style="font-size: 16px; font-family: 'DejaVu Sans'; fill: #526777" transform="translate(185.5825 297.480565)">n = 112</text>
+     </g>
+    </g>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 278.7264 187.810435 
+L 373.0752 187.810435 
+" clip-path="url(#pc44d0318bd)" style="fill: none; stroke: #be5c37; stroke-width: 2.7"/>
+    <path d="M 512.0064 272.269565 
+L 658.1952 272.269565 
+" clip-path="url(#pc44d0318bd)" style="fill: none; stroke: #be5c37; stroke-width: 2.7"/>
+   </g>
+   <g id="line2d_9">
+    <defs>
+     <path id="m27a652e579" d="M 0 7 
+L 0 -7 
+" style="stroke: #be5c37; stroke-width: 2.7"/>
+    </defs>
+    <g clip-path="url(#pc44d0318bd)">
+     <use xlink:href="#m27a652e579" x="278.7264" y="187.810435" style="fill: #be5c37; stroke: #be5c37; stroke-width: 2.7"/>
+     <use xlink:href="#m27a652e579" x="512.0064" y="272.269565" style="fill: #be5c37; stroke: #be5c37; stroke-width: 2.7"/>
+    </g>
+   </g>
+   <g id="line2d_10">
+    <g clip-path="url(#pc44d0318bd)">
+     <use xlink:href="#m27a652e579" x="373.0752" y="187.810435" style="fill: #be5c37; stroke: #be5c37; stroke-width: 2.7"/>
+     <use xlink:href="#m27a652e579" x="658.1952" y="272.269565" style="fill: #be5c37; stroke: #be5c37; stroke-width: 2.7"/>
+    </g>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #17334a" x="384.48" y="194.156997" transform="rotate(-0 384.48 194.156997)">11.6%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007e87" x="672.192" y="278.616128" transform="rotate(-0 672.192 278.616128)">62.0%</text>
+   </g>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 25px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #183446" x="47.52" y="59.892094" transform="rotate(-0 47.52 59.892094)">A good plan still has to get flown</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526777" x="47.52" y="91.3935" transform="rotate(-0 47.52 91.3935)">American Airlines trial · Jan–May 2025 · reduction relative to control flights</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #183446" x="267.84" y="357.84" transform="rotate(-0 267.84 357.84)">Reduction in observed contrail rate</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #183446" x="47.52" y="396.18" transform="rotate(-0 47.52 396.18)">Metric: satellite-observed contrail distance per flight distance. Lines show 95% confidence intervals.</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #183446" x="47.52" y="422.7624" transform="rotate(-0 47.52 422.7624)">The adherence subgroup is selected, not a second randomized arm. These are not warming percentages.</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #183446" x="47.52" y="449.856" transform="rotate(-0 47.52 449.856)">Intervals: 2.1–20.3% (assigned group); 47.1–75.3% (adherence subgroup).</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526777" x="47.52" y="483.084" transform="rotate(-0 47.52 483.084)">Source: Sankar et al. (2026), JECATS · doi:10.5194/jecats-1-6-2026 · published 19 Nov 2026</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc44d0318bd">
+   <rect x="267.84" y="132.912" width="518.4" height="194.256"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,5 @@
+figure,metric,group,value_percent,lower_95_percent,upper_95_percent,n,study_period,source
+02,share of all flights,strongest warming subset,2.7,,,,2019,https://doi.org/10.5194/acp-24-6071-2024
+02,share of global annual net contrail energy forcing,same subset,80,,,,2019,https://doi.org/10.5194/acp-24-6071-2024
+03,observed contrail distance per flight distance reduction vs control,intent to treat,11.6,2.1,20.3,1232,2025-01-15 to 2025-05-13,https://doi.org/10.5194/jecats-1-6-2026
+03,observed contrail distance per flight distance reduction vs control,per protocol,62,47.1,75.3,112,2025-01-15 to 2025-05-13,https://doi.org/10.5194/jecats-1-6-2026

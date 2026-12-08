@@ -1,0 +1,82 @@
+{
+  "original_docx_words": 1504,
+  "new_editorial_words_including_captions": 554,
+  "reduction_percent": 63.2,
+  "visual_sections": [
+    {
+      "heading": "A thin streak can become a much bigger cloud.",
+      "text": "In cold, humid air, aircraft trails can persist and spread. They reflect some sunlight and trap escaping heat; their combined climate effect is warming overall. At night, there is no sunlight to reflect.",
+      "images": [
+        "AtlanticOcean_tmo_2012147_lrg.png",
+        "AtlanticOcean_amo_2012147_lrg.png"
+      ],
+      "caption": "Off Newfoundland, May 26, 2012: Terra at 14:35 UTC (left); Aqua nearly two hours later (right). Watch the narrow trails broaden and drift. Not an avoidance experiment.",
+      "credit": "NASA / Jeff Schmaltz, LANCE MODIS Rapid Response Team, Goddard Space Flight Center.",
+      "source": "https://science.nasa.gov/earth/earth-observatory/the-evolution-of-a-contrail-78154/",
+      "alt": [
+        "Satellite view of narrow and spreading contrails off Newfoundland, observed by Terra on May 26, 2012.",
+        "The same area observed by Aqua nearly two hours later; several contrails have broadened and drifted."
+      ]
+    },
+    {
+      "heading": "Target the flights that matter most.",
+      "text": "The opportunity is concentrated. This does not mean we can identify every problem flight perfectly tomorrow. It means better targeting could make a small number of adjustments count for a lot.",
+      "images": [
+        "01_target_the_impact.png"
+      ],
+      "caption": "Teoh et al. (2024): 2.7% of flights accounted for 80% of modeled net contrail energy forcing in 2019. This measures accumulated heating effect, not a measured avoidance benefit.",
+      "source": "https://acp.copernicus.org/articles/24/6071/2024/",
+      "alt": [
+        "Two bars show the same flight subset: 2.7 percent of flights and 80 percent of modeled global net contrail energy forcing in 2019."
+      ]
+    },
+    {
+      "heading": "This is a seriously cool use of AI.",
+      "text": "Google combines weather data, satellite observations, flight information, machine learning and atmospheric physics to help answer a useful question: where should this aircraft fly? The impressive part is turning all that data into a decision a dispatcher can use.",
+      "images": [
+        "02_data_to_decision.png"
+      ],
+      "caption": "Simplified from Google\u2019s forecast documentation: machine learning estimates contrail probability; the CoCiP physics model estimates climate impact. Observations help train and evaluate the system.",
+      "source": "https://developers.google.com/contrails/v1/forecast-description",
+      "alt": [
+        "Machine learning estimates contrail probability and atmospheric physics estimates impact. Their outputs guide flight planning; satellite observations help check the results."
+      ]
+    },
+    {
+      "heading": "The plane stays the same. The route gets smarter.",
+      "text": "Sometimes avoiding the wrong layer of air takes a modest altitude change. The right adjustment depends on weather, aircraft performance and airspace. Crew and air traffic control retain authority; added fuel belongs in the climate calculation.",
+      "images": [
+        "03_change_the_altitude.png"
+      ],
+      "caption": "Illustration only, not an operational flight plan. Cambridge\u2019s Aviation Impact Accelerator describes altitude changes of around 2,000 feet as one possible approach.",
+      "source": "https://www.cisl.cam.ac.uk/news/cambridge-university-launches-first-uk-focused-policy-proposal-reducing-contrails",
+      "alt": [
+        "An illustrative route descends from 35,000 to 33,000 feet before a cold humid layer, passes below it, and climbs back afterward."
+      ]
+    },
+    {
+      "heading": "The trials are promising. Adoption matters.",
+      "text": "The larger American Airlines study shows both the opportunity and the work ahead. Getting a useful forecast into routine operations\u2014and getting the plan flown\u2014matters.",
+      "images": [
+        "04_what_the_trial_found.png"
+      ],
+      "caption": "Sankar et al. (2026). Metric: satellite-observed contrail distance per flight distance. The 62% result is a selected subgroup, not the whole program. No significant fuel difference was detected; that does not establish zero added fuel.",
+      "source": "https://jecats.copernicus.org/articles/1/6/2026/",
+      "alt": [
+        "Observed contrail rate fell 11.6 percent in 1,232 eligible assigned flights, and 62 percent in the 112-flight subgroup that followed the plan. Confidence intervals are 2.1\u201320.3 and 47.1\u201375.3 percent respectively."
+      ]
+    },
+    {
+      "heading": "Give airlines a reason to make the adjustment.",
+      "text": "My proposal: test a targeted tax credit for qualifying avoidance actions. Use standardized records to verify the action, then independently assess whether the program delivers a net climate benefit. Keep the reward understandable, the budget bounded and the results public.",
+      "images": [
+        "05_make_action_worthwhile.png"
+      ],
+      "caption": "Flight records show what happened. Estimating the climate benefit also requires a comparison with what would otherwise have happened, accounting for fuel and uncertainty.",
+      "source": null,
+      "alt": [
+        "Proposed process: recommend a qualifying adjustment, fly the approved plan, record trajectory and fuel, and accumulate qualifying actions toward an annual airline tax credit. Independently evaluate net climate benefit."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "data_kind": "synthetic",
+  "scientific_validation": "not_established",
+  "target": "supplied observable-persistence label",
+  "input_sha256": "497aaf22c27481483efad182c927b390328a61e515ee063835de072f7aeaac9a",
+  "metrics": {
+    "raw_forecast": {
+      "brier_score": 0.13439893826149876,
+      "log_loss": 0.43408220544000004,
+      "average_precision": 0.3958981494668697
+    },
+    "logistic_recalibration": {
+      "brier_score": 0.13314107505670514,
+      "log_loss": 0.4267872725609218,
+      "average_precision": 0.3958981494668697
+    },
+    "boosted_and_calibrated": {
+      "brier_score": 0.13925758608544972,
+      "log_loss": 0.44380897930675517,
+      "average_precision": 0.3517216520389575
+    }
+  },
+  "embargo_days": 1,
+  "splits": {
+    "train": {
+      "rows": 420,
+      "from": "2024-01-01 00:00:00+00:00",
+      "to": "2024-02-04 11:00:00+00:00"
+    },
+    "calibration": {
+      "rows": 132,
+      "from": "2024-02-06 00:00:00+00:00",
+      "to": "2024-02-16 11:00:00+00:00"
+    },
+    "test": {
+      "rows": 144,
+      "from": "2024-02-18 00:00:00+00:00",
+      "to": "2024-02-29 11:00:00+00:00"
+    }
+  }
+}

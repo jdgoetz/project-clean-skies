@@ -1,0 +1,33 @@
+[
+  {
+    "flight_id": "SYNTHETIC-FLIGHT-001",
+    "operator_id": "DEMO-AIRLINE",
+    "policy_version": "illustrative-v0",
+    "metric": "GWP100",
+    "reasons": [],
+    "status": "simulation_eligible",
+    "amount_usd": "100.00"
+  },
+  {
+    "flight_id": "SYNTHETIC-FLIGHT-002",
+    "operator_id": "DEMO-AIRLINE",
+    "policy_version": "illustrative-v0",
+    "metric": "GWP100",
+    "reasons": [
+      "evidence_complete_not_confirmed"
+    ],
+    "status": "hold",
+    "amount_usd": "0.00"
+  },
+  {
+    "flight_id": "SYNTHETIC-FLIGHT-003",
+    "operator_id": "DEMO-AIRLINE",
+    "policy_version": "illustrative-v0",
+    "metric": "GWP100",
+    "reasons": [
+      "no_positive_conservative_net_benefit"
+    ],
+    "status": "hold",
+    "amount_usd": "0.00"
+  }
+]
