@@ -19,6 +19,10 @@ The spring 21 UTC comparison uses new target hours on 90 of the existing dates. 
 
 [Full-precision results](scores.csv) · [Paired differences and intervals](weekly_intervals.csv) · [Pressure changes along the path](pressure_displacement_hpa.csv)
 
+## Daily allocation diagnostic
+
+The fixed-pressure model captured 61.53% using its annual threshold. Keeping its within-day rankings and giving it Google’s flagged flight distance on each of the 363 dates raised capture to 62.74%. Google captured 65.73%, so 3.00 percentage points remained after matching daily traffic. The Google comparison uses the same two adjacent published thresholds and the same interpolation weight on every date to reconstruct its annual 10% operating point. Matching daily budgets is a retrospective diagnostic. It assesses where the difference occurs and does not establish what caused it.
+
 ## What changed
 
 Both refitted models start with the prior cloud-ice classifier's inputs, including local temperature, humidity at three levels, local ice, horizontal winds, time and location. Each adds four predictors from the twelve forecast locations after release: average humidity, final humidity, average ambient cloud ice and final ambient cloud ice. Humidity here is GFS relative humidity. Ambient ice is GFS cloud ice mixing ratio.
@@ -45,6 +49,7 @@ Run from the historical replay root. The shared [replay instructions](../README.
 | [prepare.py](prepare.py) | Joins path features to identical training and evaluation rows and verifies the earlier fixed-pressure humidity features. |
 | [fit.py](fit.py) | Fits both classifiers using the original baseline settings and grouped calibration folds. Supports the original archive and Windows prepared inputs. |
 | [evaluate.py](evaluate.py) | Computes paired area and kilometer capture at the specified traffic shares. Checks the original baseline, Google totals and spring operating point. |
+| [daily_allocation.py](daily_allocation.py) | Reads the prepared model features and published Google threshold curves. Reproduces the annual comparison and measures how much of its gap remains at matched daily traffic shares. Run after evaluate.py. |
 | [uncertainty.py](uncertainty.py) | Calculates paired weekly resampling intervals from the per-day area totals. |
 | [Run_Plume_3D.cmd](../Run_Plume_3D.cmd) | Runs the prepared experiment on Windows using the original environment and dataset. |
 
