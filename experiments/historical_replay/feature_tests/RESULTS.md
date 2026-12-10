@@ -42,3 +42,5 @@ For 2024, the decision cutoff is 17:50 UTC for the 18 UTC regional hour at FL340
 The score is the share of area-weighted satellite-positive grid cells captured at a fixed share of total flown distance. Matched-kilometer capture is reported separately. Historical fold scores use segment labels and segment counts, so their percentages have a different denominator. The 2024 benchmark was used to compare earlier features. Its maximum is an exploratory result pending evaluation on fresh dates.
 
 [Full-precision scores](scores.csv) · [Window and feature coverage](train_coverage.csv) · [Forecast availability](test_availability.csv) · [Historical selection](selection.json)
+
+[Google comparison at matched seasonal flight-distance budgets](../diagnostics/google_seasons.md)

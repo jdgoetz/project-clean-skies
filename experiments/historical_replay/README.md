@@ -77,6 +77,7 @@ For rebuilding the wider historical study, run scripts with this directory as th
 | [full28/deliver.py](full28/deliver.py) | Builds the run report and archive with the fit, matched data, splits and weather provenance. |
 | [diagnostics/clean_skies_season_budget.py](diagnostics/clean_skies_season_budget.py) | Tests matching Contrails.org’s seasonal shares of flagged traffic in hindsight for the 12-window fit. |
 | [diagnostics/clean_skies_budget_full28.py](diagnostics/clean_skies_budget_full28.py) | Repeats that retrospective traffic-allocation diagnostic for the 28-window fit. |
+| [diagnostics/google_seasons.py](diagnostics/google_seasons.py) | Keeps the cloud-ice model fixed and interpolates Google's published curve to the same share of flight distance within each season. Reads feature_tests/daily.csv and the cached provider shards. |
 
 ### Humidity inputs and decision time
 
