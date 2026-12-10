@@ -8,7 +8,13 @@ import pandas as pd
 ROOT = Path("plume3d")
 
 
-def intervals(frame, draws=10000):
+def intervals(frame, draws=10000, comparisons=None):
+    if comparisons is None:
+        comparisons = [
+            ("moving", "flat"),
+            ("moving", "cloud_ice"),
+            ("flat", "cloud_ice"),
+        ]
     rng = np.random.default_rng(62026)
     rows = []
     for scope, group in frame.groupby("scope", sort=False):
@@ -21,11 +27,7 @@ def intervals(frame, draws=10000):
         weeks = hits.groupby(hits.index.to_period("W-SUN")).sum()
         indices = rng.integers(0, len(weeks), size=(draws, len(weeks)))
         denom = weeks.area_weight.to_numpy()[indices].sum(axis=1)
-        for name, comparator in [
-            ("moving", "flat"),
-            ("moving", "cloud_ice"),
-            ("flat", "cloud_ice"),
-        ]:
+        for name, comparator in comparisons:
             delta = weeks[name] - weeks[comparator]
             ci = np.quantile(
                 100 * delta.to_numpy()[indices].sum(axis=1) / denom, [0.025, 0.975]

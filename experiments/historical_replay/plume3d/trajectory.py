@@ -54,7 +54,9 @@ class Grid:
         )
 
 
-def follow(current, future, lat, lon, release_pressure, vertical):
+def follow(
+    current, future, lat, lon, release_pressure, vertical, *, include_rh_samples=False
+):
     """Euler advection with winds in m/s and pressure velocity in Pa/s, at ten-minute intervals."""
     y = np.asarray(lat, dtype=float)
     x = np.asarray(lon, dtype=float)
@@ -86,12 +88,15 @@ def follow(current, future, lat, lon, release_pressure, vertical):
         frac = (i + 1) / 18
         rh.append(sample("rh", frac, a, b))
         ice.append(sample("ice", frac, a, b))
-    return dict(
+    values = dict(
         mean_rh=np.mean(rh, axis=0),
         end_rh=rh[-1],
         mean_ice=np.mean(ice, axis=0),
         end_ice=ice[-1],
-    ), delta_max
+    )
+    if include_rh_samples:
+        values["rh_samples"] = np.stack(rh)
+    return values, delta_max
 
 
 def pair(a, b, lat, lon, p):

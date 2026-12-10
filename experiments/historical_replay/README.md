@@ -6,6 +6,8 @@ The [seven-feature comparison](feature_tests/RESULTS.md) evaluates downwind humi
 
 The [three-dimensional plume experiment](plume3d/README.md) compares downwind humidity and cloud ice along fixed-pressure and rising or sinking paths, with an additional spring target hour.
 
+The [humidity and class-balance comparison](plume_stretches/README.md) evaluates the minimum humidity, the length of humid stretches and two ways of giving rare satellite matches more influence during training.
+
 ## What changed
 
 The 2024 comparison covers 363 common dates, the hour centered on 18 UTC, FL340 and the study rectangle from 20–50°N and 134–63°W. Each annual score measures satellite-positive grid-cell area captured when flagging 10% of flown distance. Kilometer-weighted capture uses a different denominator. The segment-level research release used in the early five-model tests has a different metric again.
