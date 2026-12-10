@@ -1,0 +1,16 @@
+# Downloaded inputs and generated run artifacts stay in the prepared study.
+/public_data/
+/run_inputs/
+/results/
+/timing/data/
+**/cache/
+**/out/
+/full28/weather/
+/humidity/test/
+/humidity/train/
+*.parquet
+*.joblib
+*.nc
+*.npz
+*.csv
+!reference/*.csv

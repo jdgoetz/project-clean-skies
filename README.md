@@ -6,6 +6,8 @@ This repository brings together the existing **Contrail Action Lab** code, refer
 
 ## Start here
 
+- [Historical forecast experiments and script index](experiments/historical_replay/README.md) covers the observed 2024 benchmark, the humidity models and the ten-minute replay.
+
 - [ML research plan](docs/ML_RESEARCH_PLAN.md): methods, evaluation strategy, data requirements, and limitations.
 - [Project handoff](PROJECT_HANDOFF.md): current state and next steps.
 - [Interactive explorer](explorer/Contrail_Explorer.html): download and open in a browser; no server required.
@@ -21,7 +23,7 @@ GitHub's file view shows HTML source. Download the HTML or clone the repository 
 | --- | --- | --- |
 | Reference benchmark | Ingestion, validation, trend analysis, figure, offline explorer; bundled 132-row aggregate snapshot | Refresh and verify upstream source before new scientific claims |
 | Geographic analysis | Aggregation, coverage masking, normalized input contract | Real spatial observations and upstream integration |
-| Machine learning | Baseline experiment harness, time-separated splits, calibration and evaluation scaffolding | Real features and defensible labels, richer models, independent effectiveness evaluation |
+| Machine learning | Historical weather and satellite-matched experiments, grouped calibration, and the original synthetic demo | Evaluate the selected model on fresh dates and measure operational effectiveness |
 | Incentive accounting | Evidence screening, simulated amounts, replay protection in a local ledger | Approved methodology, authenticated evidence, legal authority, independent verification |
 | Airline and government applications | Architecture and data contracts | Live ingestion, operator integration, deployment and validation |
 | Publication | Editable HTML article, image assets, Markdown, earlier Word/PDF drafts | Editorial review and publication |

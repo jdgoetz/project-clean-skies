@@ -1,0 +1,4 @@
+model,days,traffic_share,area_capture,method
+Clean Skies,363,0.10000000000000221,0.5263604736995673,exact traffic-weighted cutoff
+Contrails.org,363,0.1,0.5831470900055944,linear interpolation between adjacent published operating points
+Google,363,0.1,0.6573266858167893,linear interpolation between adjacent published operating points
