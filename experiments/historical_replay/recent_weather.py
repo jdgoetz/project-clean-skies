@@ -9,11 +9,8 @@ import io
 import json
 import threading
 import requests
-import eccodes
 import numpy as np
 import pandas as pd
-from pycontrails import GeoVectorDataset
-from pycontrails.models.pcr import PCR
 
 BASE = Path("run_inputs/gfs_recent")
 VARIABLES = {"TMP":"temp", "RH":"humidity", "SPFH":"specific_humidity", "UGRD":"u", "VGRD":"v"}
@@ -22,6 +19,9 @@ LAT,LON=lat.ravel(),lon.ravel()
 II,JJ=(90-LAT).astype(int),(LON%360).astype(int)
 local = threading.local()
 def fetch_day(day, cycle=6):
+    import eccodes
+    from pycontrails import GeoVectorDataset
+    from pycontrails.models.pcr import PCR
     file=BASE / (day.strftime("%Y%m%d")+".npz")
     if file.exists():return
     date=day.strftime("%Y%m%d")

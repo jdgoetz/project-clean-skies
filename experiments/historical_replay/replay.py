@@ -12,7 +12,6 @@ from scipy.interpolate import RegularGridInterpolator
 from sklearn.ensemble import HistGradientBoostingClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import average_precision_score, brier_score_loss, roc_auc_score
-from pycontrails.physics import units
 
 OUT=Path("results")
 CORE=["lat","lng","altitude","solar_sin","solar_cos","season_sin","season_cos"]
@@ -62,6 +61,7 @@ def assess(df,names,title):
     if title=='archived_gfs':joblib.dump(models['Weather only'], 'run_inputs/weather_only.joblib')
     print(title,splitinfo,flush=True);print(pd.DataFrame(scores).to_string(index=False),flush=True)
 def join_gfs(df,clock):
+    from pycontrails.physics import units
     names=["Temperature_isobaric","Relative_humidity_isobaric","u-component_of_wind_isobaric","v-component_of_wind_isobaric"]
     bins=clock.dt.round('3h');blocks=[]
     for path in sorted(Path('run_inputs/gfs_2019').glob('*.nc')):

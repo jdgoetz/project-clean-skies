@@ -2,6 +2,8 @@
 
 Clean Skies trains a classifier on historical aircraft segments with satellite matches, then evaluates gridded forecasts against ContrailBench. The script index below maps each processing step to its input and output. For subsequent runs, record the script revision, input data, fitted model, cutoff, evaluated dates, traffic budget and score. A shared script can support multiple runs.
 
+The [seven-feature comparison](feature_tests/RESULTS.md) evaluates downwind humidity, vertical motion, cloud ice, snow, cloud cover, rotation and divergence. Its [script index](feature_tests/README.md) also gives the rerun commands.
+
 ## What changed
 
 The 2024 comparison covers 363 common dates, the hour centered on 18 UTC, FL340 and the study rectangle from 20–50°N and 134–63°W. Each annual score measures satellite-positive grid-cell area captured when flagging 10% of flown distance. Kilometer-weighted capture uses a different denominator. The segment-level research release used in the early five-model tests has a different metric again.
@@ -89,4 +91,4 @@ For rebuilding the wider historical study, run scripts with this directory as th
 | [timing/prepare.py](timing/prepare.py) | Builds the compact timing dataset from completed one-hour and benchmark caches and checks whether newer 18 UTC guidance was available at 17:50. |
 | [timing/compare.py](timing/compare.py) | Reruns the frozen three-altitude tree for both cutoffs, checks the one-hour result against its reference, and writes the two operating points. |
 
-Downwind plume tracking, vertical air motion, cloud ice, snow, cloud cover and wind rotation or divergence remain candidate additions to the three-altitude model.
+The follow-up [feature experiments](feature_tests/RESULTS.md) compare these additions against the ten-minute, three-altitude baseline.

@@ -14,3 +14,10 @@
 *.npz
 *.csv
 !reference/*.csv
+
+/feature_tests/fits/
+/feature_tests/test_cells/
+!feature_tests/scores.csv
+!feature_tests/train_coverage.csv
+!feature_tests/test_availability.csv
+!feature_tests/fold_scores.csv

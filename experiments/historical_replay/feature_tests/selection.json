@@ -1,0 +1,47 @@
+{
+  "metric": "positive-count-weighted held-fold segment capture at 10% of segments",
+  "top_three_positive": [
+    "vertical_motion",
+    "downwind",
+    "snow"
+  ],
+  "cv_choice": "all",
+  "variants": {
+    "baseline": [],
+    "downwind": [
+      "downwind"
+    ],
+    "vertical_motion": [
+      "vertical_motion"
+    ],
+    "cloud_ice": [
+      "cloud_ice"
+    ],
+    "snow": [
+      "snow"
+    ],
+    "cloud_cover": [
+      "cloud_cover"
+    ],
+    "rotation": [
+      "rotation"
+    ],
+    "spreading": [
+      "spreading"
+    ],
+    "all": [
+      "downwind",
+      "vertical_motion",
+      "cloud_ice",
+      "snow",
+      "cloud_cover",
+      "rotation",
+      "spreading"
+    ],
+    "selected_subset": [
+      "vertical_motion",
+      "downwind",
+      "snow"
+    ]
+  }
+}

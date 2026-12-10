@@ -6,7 +6,6 @@ import joblib
 import numpy as np
 import pandas as pd
 from scipy.interpolate import RegularGridInterpolator
-from pycontrails.physics import units
 from replay import add_clock, logit
 from recent_weather import LAT, LON
 from get_benchmark import SOURCES
@@ -27,6 +26,7 @@ def read_grid(source, name):
     return grid
 
 def forecast(valid, weather, model):
+    from pycontrails.physics import units
     fields, tree, calibration = model
     frame = pd.DataFrame({f:weather[f] for f in ["temp", "humidity", "u", "v"]})
     frame["lat"], frame["lng"] = LAT, LON

@@ -6,7 +6,7 @@ This repository brings together the existing **Contrail Action Lab** code, refer
 
 ## Start here
 
-- [Historical forecast experiments and script index](experiments/historical_replay/README.md) covers the observed 2024 benchmark, the humidity models and the ten-minute replay.
+- [Historical forecast experiments and script index](experiments/historical_replay/README.md) covers the observed 2024 benchmark, the humidity models, the ten-minute replay and the [seven-feature comparison](experiments/historical_replay/feature_tests/RESULTS.md).
 
 - [ML research plan](docs/ML_RESEARCH_PLAN.md): methods, evaluation strategy, data requirements, and limitations.
 - [Project handoff](PROJECT_HANDOFF.md): current state and next steps.
