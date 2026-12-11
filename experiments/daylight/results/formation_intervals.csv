@@ -1,0 +1,13 @@
+sample,model,reference,target,capture,reference_capture,delta_pp,lo,hi,valid_draws
+formation,margin,upwind,positive_cell_area_weight,61.49229,62.17924,-0.68695,-1.13779,-0.06068,4000
+formation,margin,upwind,attributed_km,64.34782,65.04270,-0.69488,-1.20571,-0.16604,4000
+formation,margin,refit,positive_cell_area_weight,61.49229,61.71407,-0.22178,-0.49656,0.14742,4000
+formation,margin,refit,attributed_km,64.34782,64.57689,-0.22907,-0.55533,0.08013,4000
+formation,rhi,upwind,positive_cell_area_weight,63.21009,62.17924,1.03085,0.32960,1.70163,4000
+formation,rhi,upwind,attributed_km,66.12511,65.04270,1.08242,0.30395,1.78666,4000
+formation,rhi,refit,positive_cell_area_weight,63.21009,61.71407,1.49602,0.74262,2.23047,4000
+formation,rhi,refit,attributed_km,66.12511,64.57689,1.54822,0.70258,2.33929,4000
+formation,margin+rhi,upwind,positive_cell_area_weight,63.18996,62.17924,1.01072,0.26158,1.63705,4000
+formation,margin+rhi,upwind,attributed_km,66.00883,65.04270,0.96613,0.21249,1.65659,4000
+formation,margin+rhi,refit,positive_cell_area_weight,63.18996,61.71407,1.47589,0.75307,2.11441,4000
+formation,margin+rhi,refit,attributed_km,66.00883,64.57689,1.43194,0.69054,2.15218,4000

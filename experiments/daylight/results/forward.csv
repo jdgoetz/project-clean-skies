@@ -1,0 +1,3 @@
+sample,model,reference,target,capture,reference_capture,delta_pp,lo,hi,valid_draws,test_dates,train_dates
+July-December,humidity,upwind,positive_cell_area_weight,65.510262,64.334622,1.175640,0.144574,2.235320,4000,184,179
+July-December,humidity,upwind,attributed_km,68.495602,67.172232,1.323369,0.090605,2.407816,4000,184,179

@@ -1,0 +1,17 @@
+metric,value,lo,hi
+area_h_vs_shift,1.350861,1.122571,1.616050
+repeat_h_vs_shift,1.515855,1.086551,2.047319
+again,0.481894,0.399206,0.557529
+again_dt37_lower_minus_upper,0.048395,-0.219630,0.369116
+again_feet_lower_minus_upper,0.061845,-0.119296,0.259924
+again_rhi_lower_minus_upper,-0.026845,-0.180583,0.136024
+long,0.080780,0.011364,0.188617
+long_dt37_lower_minus_upper,0.157762,-0.004536,0.429787
+long_feet_lower_minus_upper,-0.083864,-0.229637,0.032744
+long_rhi_lower_minus_upper,0.057920,-0.028862,0.164751
+later_match,0.108635,0.032374,0.217691
+later_match_dt37_lower_minus_upper,0.155406,-0.022620,0.447679
+later_match_feet_lower_minus_upper,-0.068769,-0.217673,0.060670
+later_match_rhi_lower_minus_upper,0.027062,-0.100829,0.152461
+shape,1.086291,0.933473,1.351152
+rate_per_hour,2.237129,1.820951,2.758988
