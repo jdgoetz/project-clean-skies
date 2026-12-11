@@ -1,0 +1,136 @@
+date,variant,seeds,at20,at40,at60,cohort
+20240118,20 min,95,39,15,4,all
+20240118,20 min relaxed,95,42,17,8,all
+20240118,5 min,95,33,13,3,all
+20240118,5 min bridge,95,44,18,4,all
+20240118,5 min linear,95,39,14,3,all
+20240121,20 min,37,18,6,4,all
+20240121,20 min relaxed,37,20,7,5,all
+20240121,5 min,37,14,3,0,all
+20240121,5 min bridge,37,20,6,3,all
+20240121,5 min linear,37,20,4,1,all
+20240222,20 min,68,33,13,7,all
+20240222,20 min relaxed,68,34,13,7,all
+20240222,5 min,68,25,6,4,all
+20240222,5 min bridge,68,37,14,7,all
+20240222,5 min linear,68,32,12,2,all
+20240301,20 min,24,5,3,1,all
+20240301,20 min relaxed,24,9,4,1,all
+20240301,5 min,24,8,2,1,all
+20240301,5 min bridge,24,11,3,2,all
+20240301,5 min linear,24,11,3,2,all
+20240304,20 min,57,26,14,8,all
+20240304,20 min relaxed,57,28,16,9,all
+20240304,5 min,57,22,14,7,all
+20240304,5 min bridge,57,29,16,8,all
+20240304,5 min linear,57,25,11,5,all
+20240521,20 min,27,9,4,2,all
+20240521,20 min relaxed,27,11,5,3,all
+20240521,5 min,27,12,5,2,all
+20240521,5 min bridge,27,13,6,2,all
+20240521,5 min linear,27,13,6,2,all
+20240821,20 min,21,14,7,2,all
+20240821,20 min relaxed,21,15,7,2,all
+20240821,5 min,21,14,5,2,all
+20240821,5 min bridge,21,14,8,2,all
+20240821,5 min linear,21,13,6,0,all
+20241011,20 min,38,19,12,5,all
+20241011,20 min relaxed,38,21,12,5,all
+20241011,5 min,38,15,7,3,all
+20241011,5 min bridge,38,21,10,3,all
+20241011,5 min linear,38,19,10,3,all
+20241021,20 min,52,30,18,12,all
+20241021,20 min relaxed,52,30,19,13,all
+20241021,5 min,52,28,15,12,all
+20241021,5 min bridge,52,31,17,13,all
+20241021,5 min linear,52,30,12,8,all
+20240118,20 min,60,29,12,4,paired
+20240118,20 min relaxed,60,31,14,7,paired
+20240118,5 min,60,24,11,3,paired
+20240118,5 min bridge,60,32,14,3,paired
+20240118,5 min linear,60,28,10,2,paired
+20240121,20 min,18,10,4,2,paired
+20240121,20 min relaxed,18,11,4,2,paired
+20240121,5 min,18,7,2,0,paired
+20240121,5 min bridge,18,9,3,0,paired
+20240121,5 min linear,18,9,3,0,paired
+20240222,20 min,30,19,6,4,paired
+20240222,20 min relaxed,30,20,6,4,paired
+20240222,5 min,30,16,5,3,paired
+20240222,5 min bridge,30,19,7,3,paired
+20240222,5 min linear,30,18,7,1,paired
+20240301,20 min,11,2,1,0,paired
+20240301,20 min relaxed,11,4,2,0,paired
+20240301,5 min,11,4,0,0,paired
+20240301,5 min bridge,11,5,1,1,paired
+20240301,5 min linear,11,5,1,1,paired
+20240304,20 min,32,14,9,6,paired
+20240304,20 min relaxed,32,16,11,7,paired
+20240304,5 min,32,12,8,4,paired
+20240304,5 min bridge,32,16,8,4,paired
+20240304,5 min linear,32,13,7,3,paired
+20240521,20 min,5,1,0,0,paired
+20240521,20 min relaxed,5,2,0,0,paired
+20240521,5 min,5,2,0,0,paired
+20240521,5 min bridge,5,2,0,0,paired
+20240521,5 min linear,5,2,0,0,paired
+20240821,20 min,8,6,4,2,paired
+20240821,20 min relaxed,8,6,4,2,paired
+20240821,5 min,8,5,3,2,paired
+20240821,5 min bridge,8,5,3,2,paired
+20240821,5 min linear,8,4,1,0,paired
+20241011,20 min,19,8,5,3,paired
+20241011,20 min relaxed,19,10,5,3,paired
+20241011,5 min,19,5,3,2,paired
+20241011,5 min bridge,19,10,5,2,paired
+20241011,5 min linear,19,9,5,2,paired
+20241021,20 min,31,19,13,9,paired
+20241021,20 min relaxed,31,19,14,10,paired
+20241021,5 min,31,17,13,10,paired
+20241021,5 min bridge,31,19,14,11,paired
+20241021,5 min linear,31,18,10,7,paired
+20240118,20 min,31,17,7,2,screened
+20240118,20 min relaxed,31,19,9,5,screened
+20240118,5 min,31,13,6,2,screened
+20240118,5 min bridge,31,17,7,2,screened
+20240118,5 min linear,31,15,5,1,screened
+20240121,20 min,6,5,4,2,screened
+20240121,20 min relaxed,6,5,4,2,screened
+20240121,5 min,6,4,2,0,screened
+20240121,5 min bridge,6,5,3,0,screened
+20240121,5 min linear,6,5,3,0,screened
+20240222,20 min,11,5,2,0,screened
+20240222,20 min relaxed,11,6,2,0,screened
+20240222,5 min,11,6,0,0,screened
+20240222,5 min bridge,11,6,2,0,screened
+20240222,5 min linear,11,6,2,0,screened
+20240301,20 min,4,1,0,0,screened
+20240301,20 min relaxed,4,2,1,0,screened
+20240301,5 min,4,2,0,0,screened
+20240301,5 min bridge,4,2,0,0,screened
+20240301,5 min linear,4,2,0,0,screened
+20240304,20 min,14,7,4,3,screened
+20240304,20 min relaxed,14,8,5,4,screened
+20240304,5 min,14,7,4,3,screened
+20240304,5 min bridge,14,10,4,3,screened
+20240304,5 min linear,14,9,4,2,screened
+20240521,20 min,2,1,0,0,screened
+20240521,20 min relaxed,2,1,0,0,screened
+20240521,5 min,2,1,0,0,screened
+20240521,5 min bridge,2,1,0,0,screened
+20240521,5 min linear,2,1,0,0,screened
+20240821,20 min,3,3,2,0,screened
+20240821,20 min relaxed,3,3,2,0,screened
+20240821,5 min,3,2,1,0,screened
+20240821,5 min bridge,3,2,1,0,screened
+20240821,5 min linear,3,2,1,0,screened
+20241011,20 min,11,4,3,2,screened
+20241011,20 min relaxed,11,5,3,2,screened
+20241011,5 min,11,3,2,1,screened
+20241011,5 min bridge,11,6,4,1,screened
+20241011,5 min linear,11,6,4,1,screened
+20241021,20 min,15,9,8,5,screened
+20241021,20 min relaxed,15,9,8,5,screened
+20241021,5 min,15,8,8,5,screened
+20241021,5 min bridge,15,9,8,5,screened
+20241021,5 min linear,15,9,8,5,screened

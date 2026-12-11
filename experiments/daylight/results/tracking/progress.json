@@ -1,0 +1,62 @@
+{
+  "windows": [
+    {
+      "date": "20240118",
+      "families": 131,
+      "linked": 77,
+      "screened": 37
+    },
+    {
+      "date": "20240121",
+      "families": 58,
+      "linked": 30,
+      "screened": 9
+    },
+    {
+      "date": "20240222",
+      "families": 91,
+      "linked": 40,
+      "screened": 14
+    },
+    {
+      "date": "20240301",
+      "families": 35,
+      "linked": 16,
+      "screened": 4
+    },
+    {
+      "date": "20240304",
+      "families": 85,
+      "linked": 42,
+      "screened": 16
+    },
+    {
+      "date": "20240521",
+      "families": 38,
+      "linked": 10,
+      "screened": 3
+    },
+    {
+      "date": "20240821",
+      "families": 27,
+      "linked": 12,
+      "screened": 3
+    },
+    {
+      "date": "20241011",
+      "families": 51,
+      "linked": 23,
+      "screened": 12
+    },
+    {
+      "date": "20241021",
+      "families": 77,
+      "linked": 46,
+      "screened": 20
+    }
+  ],
+  "errors": [],
+  "screened_candidates": 118,
+  "target": 100000,
+  "remaining": 99882
+}

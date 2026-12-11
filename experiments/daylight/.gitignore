@@ -3,3 +3,6 @@ cache/
 *.log
 __pycache__/
 weights/
+
+results/tracking/observations.csv
+results/tracking/tracks.csv

@@ -7,7 +7,7 @@ grid = Proj("+proj=laea +lat_0=39 +lon_0=-84 +datum=WGS84 +units=km")
 ny, nx = 512, 768
 
 
-def pixel_index():
+def pixel_index(grid=grid, ny=ny, nx=nx):
     # Perspective from GOES-East to a nominal cruise-height cloud, fixed grid.
     row, col = np.indices((ny, nx))
     lon, lat = grid(2 * col - nx, ny - 2 * row, inverse=True)

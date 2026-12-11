@@ -7,8 +7,9 @@ from pathlib import Path
 import netCDF4
 import numpy as np
 import torch
+
 from acquire import ages, cache, days
-from geometry import nx, ny, pixel_index
+from geometry import pixel_index
 
 
 def network(root, weights):
@@ -28,10 +29,10 @@ def network(root, weights):
     return model.eval()
 
 
-def image(folder, age, xy):
+def image(folder, age, xy, multiband=None):
     channels = {}
     for band in [11, 13, 14, 15]:
-        with netCDF4.Dataset(folder / f"{age}_{band}.nc") as f:
+        with netCDF4.Dataset(multiband or folder / f"{age}_{band}.nc") as f:
             x, y = f["x"][:].data.astype(float), f["y"][:].data.astype(float)
             col, row = [
                 np.rint((a - b[0]) * (len(b) - 1) / (b[-1] - b[0])).astype(int)
@@ -43,7 +44,13 @@ def image(folder, age, xy):
                 and row.max() < len(y)
                 and col.max() < len(x)
             )
-            channels[band] = f["CMI"][:].filled(np.nan)[row, col]
+            if multiband and not np.all(
+                f[f"DQF_C{band}"][:].filled(255)[row, col] == 0
+            ):
+                raise ValueError("Multiband quality flag")
+            channels[band] = f[f"CMI_C{band}" if multiband else "CMI"][:].filled(
+                np.nan
+            )[row, col]
     red = (channels[15] - channels[13] + 4) / 6
     green = (channels[14] - channels[11] + 4) / 9
     blue = (channels[13] - 243) / 60
@@ -55,6 +62,7 @@ def image(folder, age, xy):
 
 @torch.inference_mode()
 def predict(model, rgb):
+    ny, nx = rgb.shape[-2:]
     out = np.zeros((ny, nx), np.uint8)
     for i in range(0, ny, 256):
         for j in range(0, nx, 256):
