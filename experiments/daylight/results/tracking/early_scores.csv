@@ -1,0 +1,9 @@
+split,model,n,events,predicted,brier,auc,average_precision
+six_to_three,pilot_frequency,56,6,0.27906977,0.12522213,0.5,0.10714286
+six_to_three,broad_frequency,56,6,0.18660287,0.10197716,0.5,0.10714286
+six_to_three,strict_logistic,56,6,0.28353528,0.13038194,0.54333333,0.20698927
+six_to_three,broad_logistic,56,6,0.18828526,0.10176082,0.6,0.19325457
+leave_date_out,pilot_frequency,99,18,0.18932435,0.15592955,0.29492455,0.13626001
+leave_date_out,broad_frequency,99,18,0.15862761,0.1515965,0.29903978,0.13711763
+leave_date_out,strict_logistic,99,18,0.19316404,0.15968573,0.44581619,0.17401329
+leave_date_out,broad_logistic,99,18,0.17073988,0.1503941,0.57133059,0.2239139

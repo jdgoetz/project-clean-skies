@@ -1,5 +1,7 @@
 # Clean Skies | Daylight persistence and forecast ranking
 
+[New one-hour persistence model and evaluation](EARLY_PERSISTENCE.md)
+
 [Five-minute satellite follow-up and survival results](TRACKING_RESULTS.md) · [Methods and batch runner](TRACKING.md)
 
 **The most reliable gain came from relative humidity over ice.** Adding this forecast value to the existing upwind score improved the annual benchmark by 1.03 percentage points and improved the chronological July–December check by 1.18 points. Keep that adjustment as a candidate for a fresh-year replay.
@@ -56,3 +58,4 @@ October 21 alone contributed 18 of 29 sustained matches from two aircraft tracks
 Carry the frozen full-year humidity weight into a new-year test. For persistence, prioritize five-minute tracking with overlap between successive masks and review a sample of aircraft matches against shifted controls. The current labels lose too many tracks to support extrapolation to full lifetimes. Keep the earlier model as the comparator and repeat both rankings on independent days.
 
 [Methods, sources and reproduction commands](METHODS.md) · [Per-date results](results/days.csv)
+
