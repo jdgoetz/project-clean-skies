@@ -1,0 +1,5 @@
+task,base,new,days,wins,delta,low,high
+third_scan,logistic,logistic_weather,9,5,-0.001628122,-0.009483034,0.01053363
+minute30,early_hazard,hazard,9,5,-0.0332233,-0.07280689,0.008585863
+minute30,early_logistic,logistic,9,5,-0.02619715,-0.07635099,0.02670168
+minute30,logistic,hazard,9,6,-0.003052372,-0.0126951,0.002648825

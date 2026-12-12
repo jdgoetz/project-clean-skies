@@ -1,5 +1,7 @@
 # Clean Skies | Daylight persistence and forecast ranking
 
+[Updated satellite models and area-hour results](PERSISTENCE_EXPERIMENTS.md)
+
 [New one-hour persistence model and evaluation](EARLY_PERSISTENCE.md)
 
 [Five-minute satellite follow-up and survival results](TRACKING_RESULTS.md) · [Methods and batch runner](TRACKING.md)
